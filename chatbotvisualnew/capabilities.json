@@ -1,0 +1,66 @@
+{
+  "privileges": [
+    {
+      "name": "WebAccess",
+      "capability": "WebAccess"
+    }
+  ],
+  "dataRoles": [
+    {
+      "displayName": "Category",
+      "name": "category",
+      "kind": "Grouping"
+    },
+    {
+      "displayName": "Measure",
+      "name": "measure",
+      "kind": "Measure"
+    }
+  ],
+  "objects": {
+    "apiSettings": {
+      "displayName": "API Settings",
+      "properties": {
+        "apiKey": { "displayName": "OpenAI API Key", "type": { "text": true } },
+        "apiEndpoint": { "displayName": "API Endpoint", "type": { "text": true } },
+        "systemPrompt": { "displayName": "System Prompt", "type": { "text": true } },
+        "secondLlmPrompt": { "displayName": "Second LLM Prompt", "type": { "text": true } }
+      }
+    },
+    "chatSettings": {
+      "displayName": "Chat Settings",
+      "properties": {
+        "maxTokens": { "displayName": "Max Tokens", "type": { "numeric": true } },
+        "temperature": { "displayName": "Temperature", "type": { "numeric": true } }
+      }
+    },
+    "styleSettings": {
+      "displayName": "Style Settings",
+      "properties": {
+        "primaryColor": { "displayName": "Primary Color", "type": { "fill": { "solid": { "color": true } } } },
+        "backgroundColor": { "displayName": "Background Color", "type": { "fill": { "solid": { "color": true } } } },
+        "buttonSize": { "displayName": "Button Size", "type": { "integer": true } },
+        "buttonIcon": { "displayName": "Button Icon", "type": { "text": true } },
+        "isCollapsed": { "displayName": "Start Collapsed", "type": { "bool": true } },
+        "chatTitle": { "displayName": "Chat Title", "type": { "text": true } }
+      }
+    },
+    "dataReductionCustomization": {
+      "displayName": "Data Reduction Customization",
+      "properties": {
+        "rowCount": { "displayName": "Row Reduction", "type": { "numeric": true }, "description": "Number of rows to fetch (15-30,000)" },
+        "columnCount": { "displayName": "Column Reduction", "type": { "numeric": true }, "description": "Number of columns to fetch (1-2,000)" }
+      }
+    }
+  },
+  "dataViewMappings": [
+    {
+      "table": {
+        "rows": {
+          "for": { "in": "values" },
+          "dataReductionAlgorithm": { "window": { "count": 30000 } }
+        }
+      }
+    }
+  ]
+}

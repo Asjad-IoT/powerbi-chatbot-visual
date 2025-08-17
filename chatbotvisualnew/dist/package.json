@@ -1,0 +1,17 @@
+{
+		"version": "1.0.0.0",
+		"author": {"name":"Asjad","email":"asjad@hypernymbiz.com"},
+		"resources": [
+			{
+				"resourceId": "rId0",
+				"sourceType": 5,
+				"file": "resources/chatbotvisualnewB234567890.pbiviz.json"
+			}
+		],
+		"visual": {"name":"chatbotvisualnew","displayName":"Chatbot Visual New","guid":"chatbotvisualnewB234567890","visualClassName":"Visual","version":"1.0.0.0","description":"A chatbot visual for Power BI","supportUrl":"https://your-support-url.com","gitHubUrl":""},
+		"metadata": {
+			"pbivizjson": {
+				"resourceId": "rId0"
+			}
+		}
+	}
